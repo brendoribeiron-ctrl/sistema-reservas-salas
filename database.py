@@ -87,13 +87,14 @@ def init_db():
         SELECT RAISE(ABORT, 'Conflito de horario: sala ja reservada');
     END
     """)
-    
+
     conn.commit()
     conn.close()
 
-
+#se o nome for igual a váriavel do arquivo rodado ele executa
 if __name__ == "__main__":
     init_db()
     conn = conexao()
     print(conn.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall())
     conn.close()
+

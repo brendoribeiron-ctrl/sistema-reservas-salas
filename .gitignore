@@ -5,3 +5,4 @@ __pycache__/
 .vscode/
 *.sqlite3
 *.db
+ver_dados.py
