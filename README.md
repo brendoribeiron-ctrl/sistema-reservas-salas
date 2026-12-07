@@ -1,3 +1,5 @@
+#thailson preferiu não usar o github
+dei uma pesquisada sobre a organização de pastas para poder criar isso 
 # Sistema de Reserva de Salas
 
 Trabalho acadêmico (ADS) — sistema de reserva de salas em **Python + SQLite**.
